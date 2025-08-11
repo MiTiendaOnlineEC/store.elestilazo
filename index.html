@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Tienda Profesional</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <h1 class="logo">MiTienda</h1>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#productos" class="nav-link">Productos</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Botón para abrir carrito -->
+<button id="btnCarrito" class="btn btn-carrito">
+  🛒 Carrito (<span id="contadorCarrito">0</span>)
+</button>
+
+<!-- Modal Carrito -->
+<div id="modalCarrito" class="modal-carrito hidden">
+  <div class="modal-contenido">
+    <h3>Tu Carrito</h3>
+    <div id="listaCarrito"></div>
+    <p id="totalCarrito" style="font-weight:700; margin-top:15px;">Total: $0.00</p>
+    <button id="btnCerrarCarrito" class="btn btn-cerrar">Cerrar</button>
+  </div>
+</div>
+
+  <section id="inicio" class="hero">
+    <div class="container">
+      <h2>Bienvenido a MiTienda</h2>
+      <p>Los mejores productos con la mejor calidad y precios justos.</p>
+      <a href="#productos" class="btn btn-primary">Ver Productos</a>
+    </div>
+  </section>
+
+  <section id="productos" class="productos-section">
+    <div class="container">
+      <h2 class="section-title">Productos Destacados</h2>
+      <div class="productos-grid">
+
+        <article class="producto-card">
+          <img src="https://via.placeholder.com/300x200" alt="Producto 1" class="producto-img" />
+          <h3 class="producto-nombre">Producto 1</h3>
+          <p class="producto-desc">Descripción corta y atractiva para el producto 1.</p>
+          <p class="producto-precio">$25.00</p>
+          <button class="btn btn-comprar">Comprar</button>
+        </article>
+
+        <article class="producto-card">
+          <img src="https://via.placeholder.com/300x200" alt="Producto 2" class="producto-img" />
+          <h3 class="producto-nombre">Producto 2</h3>
+          <p class="producto-desc">Descripción corta y atractiva para el producto 2.</p>
+          <p class="producto-precio">$35.00</p>
+          <button class="btn btn-comprar">Comprar</button>
+        </article>
+
+        <article class="producto-card">
+          <img src="https://via.placeholder.com/300x200" alt="Producto 3" class="producto-img" />
+          <h3 class="producto-nombre">Producto 3</h3>
+          <p class="producto-desc">Descripción corta y atractiva para el producto 3.</p>
+          <p class="producto-precio">$45.00</p>
+          <button class="btn btn-comprar">Comprar</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto-section">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+      <form id="contactoForm" class="contacto-form">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 MiTienda. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
